@@ -1,0 +1,6 @@
+{
+  "name": "CalcuFX Scientific",
+  "description": "Precision scientific calculator modeled on Casio ClassWiz with natural display, graphing, matrices, statistics, complex numbers, base-N, unit conversions, and offline mobile install.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
